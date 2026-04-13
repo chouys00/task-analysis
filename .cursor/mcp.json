@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "web-fetcher": {
+      "command": "npx",
+      "args": ["tsx", "src/index.ts"],
+      "env": {
+        "BASE_URL": "https://zentao.gbboss.com",
+        "LOGIN_URL": "https://zentao.gbboss.com/user-login.html",
+        "USERNAME": "t_patrick",
+        "PASSWORD": "你的明文密碼"
+      }
+    }
+  }
+}
